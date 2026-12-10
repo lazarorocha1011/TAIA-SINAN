@@ -1,0 +1,24 @@
+Papel,Posto_Selecao,Variavel,Significado,Tipo,Origem,Metrica_Treino,Valor_Metrica,Tratamento_Pipeline
+Preditora,1,TPUNINOT,Tipo de Unidade Notificadora,Categórica,Original,V de Cramér,0.2125,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,2,FAIXA_ETARIA,Faixa Etária Oficial (0-19 / 20-59 / 60+ / Faltante),Categórica,Derivada (NU_IDADE_N),V de Cramér,0.1417,Discretização legal (ECA/Estatuto do Idoso) + One-Hot Encoding
+Preditora,3,AGRAVALCOO,Agravo Associado: Alcoolismo,Categórica,Original,V de Cramér,0.1056,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,4,CS_ESCOL_N,Nível de Escolaridade,Categórica,Original,V de Cramér,0.1012,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,5,HIV,Resultado da Sorologia para HIV,Categórica,Original,V de Cramér,0.0953,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,6,POP_RUA,População em Situação de Rua,Categórica,Original,V de Cramér,0.0847,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,7,TRATAMENTO,Tipo de Ingresso/Tratamento (sem casos Pós-óbito),Categórica,Original,V de Cramér,0.0756,Exclusão Pós-óbito; 'Não sabe' -> 'Faltante' + One-Hot Encoding
+Preditora,8,AGRAVOUTRA,Outros Agravos Associados,Categórica,Original,V de Cramér,0.0743,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,9,POP_LIBER,População Privada de Liberdade,Categórica,Original,V de Cramér,0.0710,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,10,AGRAVTABAC,Agravo Associado: Tabagismo,Categórica,Original,V de Cramér,0.0644,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,11,AGRAVDOENC,Agravo Associado: Doença Mental,Categórica,Original,V de Cramér,0.0608,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,12,AGRAVDIABE,Agravo Associado: Diabetes Mellitus,Categórica,Original,V de Cramér,0.0602,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,13,NU_COMU_EX,Número de Contatos Examinados,Numérica,Original,Ponto-Bisserial (|r|),0.0594,Sentinelas -> NaN + Imputação pela mediana intra-dobra (1.0)
+Preditora,14,AGRAVDROGA,Agravo Associado: Drogas Ilícitas,Categórica,Original,V de Cramér,0.0502,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,15,SG_UF,UF de Residência,Categórica,Original,V de Cramér,0.0483,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,16,CRITERIO_LABORATORIAL,Critério de Confirmação Diagnóstica,Categórica,Original,V de Cramér,0.0456,One-Hot Encoding (sem faltantes)
+Preditora,17,RAIOX_TORA,Radiografia de Tórax no Diagnóstico,Categórica,Original,V de Cramér,0.0414,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,18,ANO_DIAG,Ano do Diagnóstico (2014-2024),Categórica,Derivada (DT_DIAG),V de Cramér,0.0400,Extração do ano de DT_DIAG + One-Hot Encoding
+Preditora,19,AGRAVAIDS,Agravo Associado: AIDS,Categórica,Original,V de Cramér,0.0340,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,20,REGIAO,Macrorregião de Residência,Categórica,Original,V de Cramér,0.0339,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,21,CS_SEXO,Sexo Biológico do Paciente,Categórica,Original,V de Cramér,0.0325,Rótulo 'Faltante' + One-Hot Encoding
+Preditora,22,BENEF_GOV,Beneficiário de Programa de Transferência de Renda,Categórica,Original,V de Cramér,0.0325,Rótulo 'Faltante' + One-Hot Encoding
+Alvo,-,TARGET,Desfecho Clínico Binário (0 = Cura; 1 = Óbito por TB),Binária,Derivada (SITUA_ENCE),-,-,Variável alvo (94.90% Cura / 5.10% Óbito por TB)
